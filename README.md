@@ -12,7 +12,7 @@ Building ideas into digital experiences.
 
 ---
 
-### 01 / ABOUT
+### 01  ABOUT
 
 Hello, I'm *whoisjayyyy*.
 
@@ -22,13 +22,13 @@ web development, and creative digital experiences.
 Currently learning, experimenting, and building
 projects to grow my skills.
 
-### 02 / TECH STACK
+### 02  TECH STACK
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" />
 </p>
 
-### 03 / CURRENT FOCUS
+### 03  CURRENT FOCUS
 
 - Learning frontend development
 - Exploring new technologies
